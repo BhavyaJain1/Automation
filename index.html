@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Playwright Runner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui; padding: 24px; background: #FAFAFA; }
+    input, button, select { padding: 8px 12px; margin: 6px 0; }
+    pre {
+      background: #111; color: #0f0; padding: 12px; border-radius: 6px;
+      max-height: 360px; overflow: auto; white-space: pre-wrap;
+    }
+    .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    label { min-width: 120px; }
+  </style>
+</head>
+<body>
+  <h1>Playwright Runner</h1>
+
+  <!-- Upload form -->
+  <form id="uploadForm" autocomplete="off" onsubmit="return false;">
+    <label>Upload .spec.js files</label><br/>
+    <input id="files" type="file" name="files" multiple accept=".spec.js" />
+    <br/>
+    <button type="button" id="uploadBtn">Upload</button>
+    <button type="button" id="refreshBtn">Refresh Files</button>
+  </form>
+
+  <!-- Run controls kept outside form to avoid submit -->
+  <div class="row" id="runControls">
+    <label for="specSelect">Spec to run</label>
+    <select id="specSelect">
+      <option value="">All specs</option>
+    </select>
+    <button id="runBtn" type="button">Run Playwright</button>
+    <button id="stopBtn" type="button" title="Stops current run (reloads stream)">Stop</button>
+  </div>
+
+  <h3>Live output</h3>
+  <pre id="live">Waiting...</pre>
+
+  <h3>Final JSON</h3>
+  <pre id="final">No run yet.</pre>
+
+  <script>
+    // Same-origin by default when served via Express; if hosting elsewhere, set BASE to 'http://localhost:3000'
+    const BASE = 'http://localhost:3000';
+
+    const uploadForm  = document.getElementById('uploadForm');
+    const uploadBtn   = document.getElementById('uploadBtn');
+    const refreshBtn  = document.getElementById('refreshBtn');
+    const runBtn      = document.getElementById('runBtn');
+    const stopBtn     = document.getElementById('stopBtn');
+    const specSelect  = document.getElementById('specSelect');
+    const live        = document.getElementById('live');
+    const finalBox    = document.getElementById('final');
+
+    let currentSSE = null;
+
+    // Prevent Enter from submitting/reloading
+    uploadForm.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') e.preventDefault();
+    }); // prevents form submit reloads on Enter [web:100][web:111]
+
+    uploadBtn.addEventListener('click', async (e) => {
+      e.preventDefault();
+      const filesInput = document.getElementById('files');
+      const fd = new FormData();
+      for (const f of filesInput.files || []) fd.append('files', f);
+      if (!fd.has('files')) {
+        live.textContent = 'Select at least one .spec.js file.';
+        return;
+      }
+      const resp = await fetch(`${BASE}/api/upload`, { method: 'POST', body: fd });
+      if (!resp.ok) {
+        live.textContent = 'Upload failed: ' + resp.status;
+        return;
+      }
+      const data = await resp.json();
+      live.textContent = data.message || JSON.stringify(data, null, 2);
+      await loadFiles();
+    }); // file upload via FormData POST [web:41][web:43]
+
+    refreshBtn.addEventListener('click', async (e) => {
+      e.preventDefault();
+      await loadFiles();
+    }); // refresh list via GET /api/files [web:80][web:82]
+
+    stopBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (currentSSE) {
+        currentSSE.close();
+        currentSSE = null;
+        live.textContent += '\n[Run stopped]\n';
+      }
+    }); // allow stopping the event stream cleanly [web:47][web:118]
+
+    runBtn.addEventListener('click', (e) => {
+      e.preventDefault(); // guard against any implicit submit
+      startRun();
+    }); // run via EventSource without navigation [web:47]
+
+    async function loadFiles() {
+      const resp = await fetch(`${BASE}/api/files`);
+      if (!resp.ok) {
+        live.textContent = 'Failed to load files list: ' + resp.status;
+        return;
+      }
+      const data = await resp.json();
+      specSelect.innerHTML = '<option value="">All specs</option>';
+      (data.files || []).forEach(name => {
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name;
+        specSelect.appendChild(opt);
+      });
+    } // list .spec.js files from backend [web:80][web:82]
+
+    function startRun() {
+      // Ensure we never navigate to the stream URL; only use EventSource
+      if (currentSSE) {
+        currentSSE.close();
+        currentSSE = null;
+      }
+      live.textContent = 'Starting...\n';
+      finalBox.textContent = 'Running...';
+
+      const chosen = specSelect.value; // '' means all
+      const url = new URL(`${BASE}/api/run/stream?headed=true`, window.location.origin);
+      if (chosen) url.searchParams.set('file', chosen);
+      console.log(url)
+      const sse = new EventSource(url.toString());
+      currentSSE = sse;
+
+      sse.onmessage = (e) => {
+        try {
+          const msg = JSON.parse(e.data);
+          if (msg.type === 'end') {
+            sse.close();
+            currentSSE = null;
+            fetch(`${BASE}/api/run/result`)
+              .then(r => {r.json(), console.log(r.json())})
+              .then(j => finalBox.textContent = JSON.stringify(j, null, 2))
+              .catch(err => finalBox.textContent = 'Failed to fetch result: ' + err.message);
+          } else if (msg.type === 'log') {
+            live.textContent += msg.line + '\n';
+            live.scrollTop = live.scrollHeight;
+          }
+        } catch {
+          live.textContent += e.data + '\n';
+        }
+      }; // consume SSE messages from Express [web:47][web:118]
+
+      sse.onerror = () => {
+        sse.close();
+        currentSSE = null;
+        live.textContent += '\n[Stream closed]\n';
+      }; // close on error to avoid odd reload behaviors [web:47]
+    }
+
+    // Initial population
+    loadFiles(); // fetch initial dropdown values [web:80][web:82]
+  </script>
+</body>
+</html>

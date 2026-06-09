@@ -1,0 +1,121 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e6]: Form Management
+        - generic [ref=e7]:
+          - paragraph [ref=e9]: (Admin)
+          - button [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+    - generic [ref=e13]:
+      - img [ref=e16]
+      - separator [ref=e17]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - button [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+            - generic [ref=e26]: Admin Panel
+            - img [ref=e27]
+          - generic [ref=e32]:
+            - button [ref=e34] [cursor=pointer]:
+              - generic [ref=e36]: Partners
+            - button [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Projects
+            - button [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Form Management
+            - button [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: Supervisors
+              - img [ref=e49]
+            - button [ref=e52] [cursor=pointer]:
+              - generic [ref=e54]: App Users
+              - img [ref=e55]
+            - button [ref=e58] [cursor=pointer]:
+              - generic [ref=e60]: Location
+            - button [ref=e62] [cursor=pointer]:
+              - generic [ref=e64]: Submitted Forms
+            - button [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: Roles and Permissions
+      - list [ref=e69]:
+        - listitem [ref=e70]
+        - listitem [ref=e71]:
+          - button [ref=e73] [cursor=pointer]:
+            - text: Help
+            - img [ref=e75]
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - img [ref=e83] [cursor=pointer]
+          - generic [ref=e87]: Filter
+        - generic [ref=e89]:
+          - generic [ref=e90]: Search by form name
+          - generic [ref=e91]:
+            - textbox [ref=e92]: Automation Test Form
+            - button [ref=e94] [cursor=pointer]:
+              - img [ref=e95]
+            - group:
+              - generic: Search by form name
+        - generic [ref=e98]:
+          - button [ref=e100] [cursor=pointer]:
+            - img [ref=e102]
+            - text: Add Form
+          - button [ref=e105] [cursor=pointer]:
+            - img [ref=e107]
+            - text: Export
+      - generic [ref=e111]:
+        - table [ref=e113]:
+          - rowgroup [ref=e114]:
+            - row [ref=e115]:
+              - columnheader [ref=e116]:
+                - generic [ref=e117]: Actions
+              - columnheader [ref=e118]:
+                - button [ref=e120] [cursor=pointer]:
+                  - text: Form
+                  - img [ref=e121]
+              - columnheader [ref=e123]:
+                - generic [ref=e124]: Project
+              - columnheader [ref=e125]:
+                - generic [ref=e126]: Questions
+              - columnheader [ref=e127]:
+                - generic [ref=e128]:
+                  - text: Upload Status
+                  - button [ref=e129] [cursor=pointer]:
+                    - img [ref=e130]
+              - columnheader [ref=e132]:
+                - generic [ref=e133]: Form Category
+          - rowgroup [ref=e134]:
+            - checkbox [ref=e135]:
+              - cell [ref=e136]:
+                - img [ref=e141] [cursor=pointer]
+              - cell [ref=e144]:
+                - paragraph [ref=e145]: Automation Test Form
+              - cell [ref=e146]:
+                - paragraph [ref=e147]: Automation project
+              - cell [ref=e148]:
+                - paragraph [ref=e149] [cursor=pointer]: Questions(9)
+              - cell [ref=e150]:
+                - paragraph [ref=e151]: Pending
+              - cell [ref=e152]:
+                - paragraph [ref=e153]: Land Information
+        - generic [ref=e155]:
+          - paragraph [ref=e156]: 1–1 of 1
+          - generic [ref=e157]:
+            - button [disabled]:
+              - img
+            - button [disabled]:
+              - img
+  - generic [ref=e160]:
+    - generic [ref=e161]:
+      - paragraph [ref=e162]: Edit
+      - img
+    - separator [ref=e163]
+    - generic [ref=e164]:
+      - paragraph [ref=e165]: Copy
+      - img
+    - separator [ref=e166]
+    - generic [ref=e167]:
+      - paragraph [ref=e168]: Delete
+      - img [ref=e169] [cursor=pointer]
+```

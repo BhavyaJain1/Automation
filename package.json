@@ -1,0 +1,19 @@
+{
+  "name": "dfd-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation project",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^20.8.0",
+    "allure-playwright": "^3.5.0",
+    "typescript": "^5.2.2"
+  }
+}

@@ -1,0 +1,244 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e6]: Form Management
+        - generic [ref=e7]:
+          - paragraph [ref=e9]: (Admin)
+          - button [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+    - generic [ref=e13]:
+      - img [ref=e16]
+      - separator [ref=e17]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - button [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+            - generic [ref=e26]: Admin Panel
+            - img [ref=e27]
+          - generic [ref=e32]:
+            - button [ref=e34] [cursor=pointer]:
+              - generic [ref=e36]: Partners
+            - button [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Projects
+            - button [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Form Management
+            - button [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: Supervisors
+              - img [ref=e49]
+            - button [ref=e52] [cursor=pointer]:
+              - generic [ref=e54]: App Users
+              - img [ref=e55]
+            - button [ref=e58] [cursor=pointer]:
+              - generic [ref=e60]: Location
+            - button [ref=e62] [cursor=pointer]:
+              - generic [ref=e64]: Submitted Forms
+            - button [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: Roles and Permissions
+      - list [ref=e69]:
+        - listitem [ref=e70]
+        - listitem [ref=e71]:
+          - button [ref=e73] [cursor=pointer]:
+            - text: Help
+            - img [ref=e75]
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - img [ref=e83] [cursor=pointer]
+          - generic [ref=e87]: Filter
+        - generic [ref=e89]:
+          - generic [ref=e90]: Search by form name
+          - generic [ref=e91]:
+            - textbox [ref=e92]: Automation T
+            - button [ref=e94] [cursor=pointer]:
+              - img [ref=e95]
+            - group:
+              - generic: Search by form name
+        - generic [ref=e98]:
+          - button [ref=e100] [cursor=pointer]:
+            - img [ref=e102]
+            - text: Add Form
+          - button [ref=e105] [cursor=pointer]:
+            - img [ref=e107]
+            - text: Export
+      - generic [ref=e111]:
+        - table [ref=e113]:
+          - rowgroup [ref=e114]:
+            - row [ref=e115]:
+              - columnheader [ref=e116]:
+                - generic [ref=e117]: Actions
+              - columnheader [ref=e118]:
+                - button [ref=e120] [cursor=pointer]:
+                  - text: Form
+                  - img [ref=e121]
+              - columnheader [ref=e123]:
+                - generic [ref=e124]: Project
+              - columnheader [ref=e125]:
+                - generic [ref=e126]: Questions
+              - columnheader [ref=e127]:
+                - generic [ref=e128]:
+                  - text: Upload Status
+                  - button [ref=e129] [cursor=pointer]:
+                    - img [ref=e130]
+              - columnheader [ref=e132]:
+                - generic [ref=e133]: Form Category
+          - rowgroup [ref=e134]:
+            - checkbox [ref=e135]:
+              - cell [ref=e136]:
+                - img [ref=e141] [cursor=pointer]
+              - cell [ref=e144]:
+                - paragraph [ref=e145]: Automation Test Form
+              - cell [ref=e146]:
+                - paragraph [ref=e147]: automation project
+              - cell [ref=e148]:
+                - paragraph [ref=e149] [cursor=pointer]: Questions(9)
+              - cell [ref=e150]:
+                - paragraph [ref=e151]: Completed
+              - cell [ref=e152]:
+                - paragraph [ref=e153]: Land Information
+        - generic [ref=e155]:
+          - paragraph [ref=e156]: 1–1 of 1
+          - generic [ref=e157]:
+            - button [disabled]:
+              - img
+            - button [disabled]:
+              - img
+  - generic [ref=e159]:
+    - generic [ref=e160]:
+      - heading "Edit Form" [level=4] [ref=e162]
+      - generic [ref=e164] [cursor=pointer]:
+        - heading "Collapse" [level=6] [ref=e165]
+        - img [ref=e166]
+      - img [ref=e169] [cursor=pointer]
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - paragraph [ref=e173]: Form Name
+          - generic [ref=e175]:
+            - textbox "Without label" [ref=e176]: Automation Test Form Edited
+            - group
+        - generic [ref=e177]:
+          - paragraph [ref=e178]: Form Category
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - text: Select Form Category
+              - generic [ref=e182]: "*"
+            - generic [ref=e183]:
+              - combobox "Select Form Category" [ref=e184]: Land Information
+              - button "Open" [ref=e186] [cursor=pointer]:
+                - img [ref=e187]
+              - group:
+                - generic: Select Form Category *
+        - generic [ref=e189]:
+          - paragraph [ref=e190]: Projects
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - text: Select Projects
+              - generic [ref=e194]: "*"
+            - generic [ref=e195]:
+              - combobox "Select Projects" [ref=e196]: Automation Project
+              - button "Open" [ref=e198] [cursor=pointer]:
+                - img [ref=e199]
+              - group:
+                - generic: Select Projects *
+        - paragraph [ref=e202]: Added Questions
+    - generic [ref=e203]:
+      - generic [ref=e204]:
+        - generic [ref=e205]:
+          - strong [ref=e207]: "1."
+          - textbox [ref=e210]: Is your farm rainfed?
+        - generic [ref=e211]:
+          - button "View Properties" [ref=e213] [cursor=pointer]:
+            - paragraph [ref=e214]: View Properties
+            - img [ref=e215]
+          - button "Delete" [ref=e217] [cursor=pointer]:
+            - paragraph [ref=e218]: Delete
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - strong [ref=e222]: "2."
+          - textbox [ref=e225]: Which crop did you grow previously?
+        - generic [ref=e226]:
+          - button "View Properties" [ref=e228] [cursor=pointer]:
+            - paragraph [ref=e229]: View Properties
+            - img [ref=e230]
+          - button "Delete" [ref=e232] [cursor=pointer]:
+            - paragraph [ref=e233]: Delete
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - strong [ref=e237]: "3."
+          - textbox [ref=e240]: What is the area of your land which is rainfed (in acres)?
+        - generic [ref=e241]:
+          - button "View Properties" [ref=e243] [cursor=pointer]:
+            - paragraph [ref=e244]: View Properties
+            - img [ref=e245]
+          - button "Delete" [ref=e247] [cursor=pointer]:
+            - paragraph [ref=e248]: Delete
+      - generic [ref=e249]:
+        - generic [ref=e250]:
+          - strong [ref=e252]: "4."
+          - textbox [ref=e255]: When did you start ploughing your land?
+        - generic [ref=e256]:
+          - button "View Properties" [ref=e258] [cursor=pointer]:
+            - paragraph [ref=e259]: View Properties
+            - img [ref=e260]
+          - button "Delete" [ref=e262] [cursor=pointer]:
+            - paragraph [ref=e263]: Delete
+      - generic [ref=e264]:
+        - generic [ref=e265]:
+          - strong [ref=e267]: "5."
+          - textbox [ref=e270]: Which crop are you growing on your land?
+        - generic [ref=e271]:
+          - button "View Properties" [ref=e273] [cursor=pointer]:
+            - paragraph [ref=e274]: View Properties
+            - img [ref=e275]
+          - button "Delete" [ref=e277] [cursor=pointer]:
+            - paragraph [ref=e278]: Delete
+      - generic [ref=e279]:
+        - generic [ref=e280]:
+          - strong [ref=e282]: "6."
+          - textbox [ref=e285]: What is the total area of your land (in acres)?
+        - generic [ref=e286]:
+          - button "View Properties" [ref=e288] [cursor=pointer]:
+            - paragraph [ref=e289]: View Properties
+            - img [ref=e290]
+          - button "Delete" [ref=e292] [cursor=pointer]:
+            - paragraph [ref=e293]: Delete
+      - generic [ref=e294]:
+        - generic [ref=e295]:
+          - strong [ref=e297]: "7."
+          - textbox [ref=e300]: When did you sow the seeds?
+        - generic [ref=e301]:
+          - button "View Properties" [ref=e303] [cursor=pointer]:
+            - paragraph [ref=e304]: View Properties
+            - img [ref=e305]
+          - button "Delete" [ref=e307] [cursor=pointer]:
+            - paragraph [ref=e308]: Delete
+      - generic [ref=e309]:
+        - generic [ref=e310]:
+          - strong [ref=e312]: "8."
+          - textbox [ref=e315]: Which crop did you grow previously?
+        - generic [ref=e316]:
+          - button "View Properties" [ref=e318] [cursor=pointer]:
+            - paragraph [ref=e319]: View Properties
+            - img [ref=e320]
+          - button "Delete" [ref=e322] [cursor=pointer]:
+            - paragraph [ref=e323]: Delete
+      - generic [ref=e324]:
+        - generic [ref=e325]:
+          - strong [ref=e327]: "9."
+          - textbox [ref=e330]: Upload the image of the fertilizer you used for fertilizer application on your land.
+        - generic [ref=e331]:
+          - button "View Properties" [ref=e333] [cursor=pointer]:
+            - paragraph [ref=e334]: View Properties
+            - img [ref=e335]
+          - button "Delete" [ref=e337] [cursor=pointer]:
+            - paragraph [ref=e338]: Delete
+      - paragraph [ref=e340] [cursor=pointer]: + Click here to add question
+    - generic [ref=e341]:
+      - button "Cancel" [ref=e343] [cursor=pointer]: Cancel
+      - button "Save" [active] [ref=e345] [cursor=pointer]:
+        - img [ref=e347]
+        - text: Save
+```

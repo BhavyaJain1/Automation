@@ -1,0 +1,350 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e6]: Supervisors
+        - generic [ref=e7]:
+          - paragraph [ref=e9]: (Admin)
+          - button [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+    - generic [ref=e13]:
+      - img [ref=e16]
+      - separator [ref=e17]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - button [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+            - generic [ref=e26]: Admin Panel
+            - img [ref=e27]
+          - generic [ref=e32]:
+            - button [ref=e34] [cursor=pointer]:
+              - generic [ref=e36]: Partners
+            - button [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Projects
+            - button [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Form Management
+            - generic [ref=e45]:
+              - button [ref=e46] [cursor=pointer]:
+                - generic [ref=e48]: Supervisors
+                - img [ref=e49]
+              - generic [ref=e54]:
+                - button [ref=e55] [cursor=pointer]:
+                  - generic [ref=e57]: State Head
+                - button [ref=e58] [cursor=pointer]:
+                  - generic [ref=e60]: District Head
+                - button [ref=e61] [cursor=pointer]:
+                  - generic [ref=e63]: Taluka Head
+            - button [ref=e65] [cursor=pointer]:
+              - generic [ref=e67]: App Users
+              - img [ref=e68]
+            - button [ref=e71] [cursor=pointer]:
+              - generic [ref=e73]: Location
+            - button [ref=e75] [cursor=pointer]:
+              - generic [ref=e77]: Submitted Forms
+            - button [ref=e79] [cursor=pointer]:
+              - generic [ref=e81]: Roles and Permissions
+      - list [ref=e82]:
+        - listitem [ref=e83]
+        - listitem [ref=e84]:
+          - button [ref=e86] [cursor=pointer]:
+            - text: Help
+            - img [ref=e88]
+    - generic [ref=e90]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - img [ref=e96] [cursor=pointer]
+          - generic [ref=e100]: Filter
+        - generic [ref=e102]:
+          - generic: Search By Supervisor Name
+          - generic [ref=e103]:
+            - textbox [ref=e104]
+            - button [ref=e106] [cursor=pointer]:
+              - img [ref=e107]
+            - group:
+              - generic: Search By Supervisor Name
+        - button [ref=e112] [cursor=pointer]:
+          - img [ref=e114]
+          - text: Add Supervisor
+      - generic [ref=e118]:
+        - table [ref=e120]:
+          - rowgroup [ref=e121]:
+            - row [ref=e122]:
+              - columnheader [ref=e123]:
+                - generic [ref=e124]: Actions
+              - columnheader [ref=e125]:
+                - generic [ref=e126]: Supervisor
+              - columnheader [ref=e127]:
+                - button [ref=e129] [cursor=pointer]:
+                  - text: Partner
+                  - img [ref=e130]
+              - columnheader [ref=e132]:
+                - generic [ref=e133]: Role
+              - columnheader [ref=e134]:
+                - generic [ref=e135]: Partner SPOC
+              - columnheader [ref=e136]:
+                - generic [ref=e137]: Location
+              - columnheader [ref=e138]:
+                - button [ref=e140] [cursor=pointer]:
+                  - text: Date Added
+                  - img [ref=e141]
+          - rowgroup [ref=e143]:
+            - checkbox [ref=e144]:
+              - cell [ref=e145]:
+                - generic [ref=e146]:
+                  - img [ref=e148] [cursor=pointer]
+                  - img [ref=e151] [cursor=pointer]
+              - cell [ref=e153]:
+                - paragraph [ref=e154]: District Check check@gmail.com 912091209
+              - cell [ref=e155]:
+                - paragraph [ref=e156]: Zenith Ok
+              - cell [ref=e157]:
+                - paragraph [ref=e158]: Taluka Head
+              - cell [ref=e159]:
+                - paragraph [ref=e160]: zenith 1
+              - cell [ref=e161]:
+                - paragraph [ref=e162]: kotakpura
+              - cell [ref=e163]:
+                - paragraph [ref=e164]: 10 August, 2025
+            - checkbox [ref=e165]:
+              - cell [ref=e166]:
+                - generic [ref=e167]:
+                  - img [ref=e169] [cursor=pointer]
+                  - img [ref=e172] [cursor=pointer]
+              - cell [ref=e174]:
+                - paragraph [ref=e175]: MukulTest7 m416kdtn@gmail.com 8877990109
+              - cell [ref=e176]:
+                - paragraph [ref=e177]: Ambujafoundation
+              - cell [ref=e178]:
+                - paragraph [ref=e179]: Taluka Head
+              - cell [ref=e180]:
+                - paragraph [ref=e181]: Richa
+              - cell [ref=e182]:
+                - paragraph [ref=e183]: bobbili
+                - paragraph [ref=e184]: ajmer
+              - cell [ref=e185]:
+                - paragraph [ref=e186]: 6 December, 2024
+            - checkbox [ref=e187]:
+              - cell [ref=e188]:
+                - generic [ref=e189]:
+                  - img [ref=e191] [cursor=pointer]
+                  - img [ref=e194] [cursor=pointer]
+              - cell [ref=e196]:
+                - paragraph [ref=e197]: MukulTest7 mukulpdaul2105gmail.com 8838381643
+              - cell [ref=e198]:
+                - paragraph [ref=e199]: Ambujafoundation
+              - cell [ref=e200]:
+                - paragraph [ref=e201]: Taluka Head
+              - cell [ref=e202]:
+                - paragraph [ref=e203]: Richa
+              - cell [ref=e204]:
+                - paragraph [ref=e205]: bobbili
+                - paragraph [ref=e206]: ajmer
+              - cell [ref=e207]:
+                - paragraph [ref=e208]: 6 December, 2024
+            - checkbox [ref=e209]:
+              - cell [ref=e210]:
+                - generic [ref=e211]:
+                  - img [ref=e213] [cursor=pointer]
+                  - img [ref=e216] [cursor=pointer]
+              - cell [ref=e218]:
+                - paragraph [ref=e219]: MukulTest7 mukulpauddll2105gmail.com 8836373643
+              - cell [ref=e220]:
+                - paragraph [ref=e221]: Ambujafoundation
+              - cell [ref=e222]:
+                - paragraph [ref=e223]: Taluka Head
+              - cell [ref=e224]:
+                - paragraph [ref=e225]: Richa
+              - cell [ref=e226]:
+                - paragraph [ref=e227]: bobbili
+                - paragraph [ref=e228]: ajmer
+              - cell [ref=e229]:
+                - paragraph [ref=e230]: 6 December, 2024
+            - checkbox [ref=e231]:
+              - cell [ref=e232]:
+                - generic [ref=e233]:
+                  - img [ref=e235] [cursor=pointer]
+                  - img [ref=e238] [cursor=pointer]
+              - cell [ref=e240]:
+                - paragraph [ref=e241]: MukulTest7 mukul.padul05.com 8838343637
+              - cell [ref=e242]:
+                - paragraph [ref=e243]: Ambujafoundation
+              - cell [ref=e244]:
+                - paragraph [ref=e245]: Taluka Head
+              - cell [ref=e246]:
+                - paragraph [ref=e247]: Richa
+              - cell [ref=e248]:
+                - paragraph [ref=e249]: bobbili
+                - paragraph [ref=e250]: ajmer
+              - cell [ref=e251]:
+                - paragraph [ref=e252]: 6 December, 2024
+            - checkbox [ref=e253]:
+              - cell [ref=e254]:
+                - generic [ref=e255]:
+                  - img [ref=e257] [cursor=pointer]
+                  - img [ref=e260] [cursor=pointer]
+              - cell [ref=e262]:
+                - paragraph [ref=e263]: MukulTest6 mukduu@gmail.com 8383838383
+              - cell [ref=e264]:
+                - paragraph [ref=e265]: Ambujafoundation
+              - cell [ref=e266]:
+                - paragraph [ref=e267]: Taluka Head
+              - cell [ref=e268]:
+                - paragraph [ref=e269]: Richa
+              - cell [ref=e270]:
+                - paragraph [ref=e271]: bobbili
+                - paragraph [ref=e272]: ajmer
+              - cell [ref=e273]:
+                - paragraph [ref=e274]: 6 December, 2024
+            - checkbox [ref=e275]:
+              - cell [ref=e276]:
+                - generic [ref=e277]:
+                  - img [ref=e279] [cursor=pointer]
+                  - img [ref=e282] [cursor=pointer]
+              - cell [ref=e284]:
+                - paragraph [ref=e285]: MukulTest5 test4@gmail.com 9988889975
+              - cell [ref=e286]:
+                - paragraph [ref=e287]: Ambujafoundation
+              - cell [ref=e288]:
+                - paragraph [ref=e289]: Taluka Head
+              - cell [ref=e290]:
+                - paragraph [ref=e291]: Richa
+              - cell [ref=e292]:
+                - paragraph [ref=e293]: bobbili
+                - paragraph [ref=e294]: ajmer
+              - cell [ref=e295]:
+                - paragraph [ref=e296]: 19 November, 2024
+            - checkbox [ref=e297]:
+              - cell [ref=e298]:
+                - generic [ref=e299]:
+                  - img [ref=e301] [cursor=pointer]
+                  - img [ref=e304] [cursor=pointer]
+              - cell [ref=e306]:
+                - paragraph [ref=e307]: MukulTest3 test1@gmail.com 9999999998
+              - cell [ref=e308]:
+                - paragraph [ref=e309]: Kokan Samagrapragatiagroproducer Limited
+              - cell [ref=e310]:
+                - paragraph [ref=e311]: Taluka Head
+              - cell [ref=e312]:
+                - paragraph [ref=e313]: Anirudha Mestry
+              - cell [ref=e314]:
+                - paragraph [ref=e315]: ajnala
+                - paragraph [ref=e316]: bhikiasain
+              - cell [ref=e317]:
+                - paragraph [ref=e318]: 22 August, 2024
+            - checkbox [ref=e319]:
+              - cell [ref=e320]:
+                - generic [ref=e321]:
+                  - img [ref=e323] [cursor=pointer]
+                  - img [ref=e326] [cursor=pointer]
+              - cell [ref=e328]:
+                - paragraph [ref=e329]: MukulTest1 testgmail.com 8822299092
+              - cell [ref=e330]:
+                - paragraph [ref=e331]: Ambujafoundation
+              - cell [ref=e332]:
+                - paragraph [ref=e333]: Taluka Head
+              - cell [ref=e334]:
+                - paragraph [ref=e335]: Richa
+              - cell [ref=e336]:
+                - paragraph [ref=e337]: bobbili
+                - paragraph [ref=e338]: ajmer
+              - cell [ref=e339]:
+                - paragraph [ref=e340]: 21 August, 2024
+            - checkbox [ref=e341]:
+              - cell [ref=e342]:
+                - generic [ref=e343]:
+                  - img [ref=e345] [cursor=pointer]
+                  - img [ref=e348] [cursor=pointer]
+              - cell [ref=e350]:
+                - paragraph [ref=e351]: Hitesh hitesh@mailinator.com 9876534587
+              - cell [ref=e352]:
+                - paragraph [ref=e353]: Wadhwaniai
+              - cell [ref=e354]:
+                - paragraph [ref=e355]: Taluka Head
+              - cell [ref=e356]:
+                - paragraph [ref=e357]: Ashutosh
+              - cell [ref=e358]:
+                - paragraph [ref=e359]: amritsar -i
+              - cell [ref=e360]:
+                - paragraph [ref=e361]: 5 April, 2024
+        - generic [ref=e363]:
+          - paragraph [ref=e364]: 1–10 of 14
+          - generic [ref=e365]:
+            - button [disabled]:
+              - img
+            - button [ref=e366] [cursor=pointer]:
+              - img [ref=e367]
+  - generic [ref=e370]:
+    - generic [ref=e371]:
+      - heading "Add Supervisor" [level=4] [ref=e373]
+      - generic [ref=e375] [cursor=pointer]:
+        - heading "Collapse" [level=6] [ref=e376]
+        - img [ref=e377]
+      - img [ref=e380] [cursor=pointer]
+      - generic [ref=e382]:
+        - generic [ref=e383]:
+          - paragraph [ref=e384]: Supervisor Name
+          - generic [ref=e385]:
+            - generic [ref=e386]:
+              - text: Enter Supervisor Name
+              - generic [ref=e387]: "*"
+            - generic [ref=e388]:
+              - textbox "Without label" [active] [ref=e389]
+              - group:
+                - generic: Enter Supervisor Name *
+            - paragraph [ref=e390]: Special characters are not allowed in Supervisor Name
+        - generic [ref=e391]:
+          - paragraph [ref=e392]: Supervisor Mobile Number
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - text: Enter Supervisor Mobile Number
+              - generic [ref=e395]: "*"
+            - generic [ref=e396]:
+              - paragraph [ref=e398]: +91 |
+              - spinbutton "Without label" [ref=e399]
+              - group:
+                - generic: Enter Supervisor Mobile Number *
+        - generic [ref=e400]:
+          - paragraph [ref=e401]: Supervisor Email Id
+          - generic [ref=e402]:
+            - generic:
+              - text: Enter Supervisor Email Id
+              - generic: "*"
+            - generic [ref=e403]:
+              - textbox "Without label" [ref=e404]
+              - group:
+                - generic: Enter Supervisor Email Id *
+        - generic [ref=e405]:
+          - paragraph [ref=e406]: Role
+          - generic [ref=e407]:
+            - generic:
+              - text: Select Role
+              - generic: "*"
+            - generic [ref=e408]:
+              - combobox "Without label" [ref=e409] [cursor=pointer]
+              - textbox:
+                - /placeholder: Select Role
+              - img
+              - group:
+                - generic: Select Role *
+        - generic [ref=e410]:
+          - paragraph [ref=e411]: Partner
+          - generic [ref=e413]:
+            - generic:
+              - text: Select Partner
+              - generic: "*"
+            - generic [ref=e414]:
+              - combobox "Select Partner" [disabled] [ref=e415]
+              - generic [ref=e416]:
+                - button "Open" [disabled]:
+                  - img
+              - group:
+                - generic: Select Partner *
+    - generic [ref=e418]:
+      - button "Cancel" [ref=e420] [cursor=pointer]: Cancel
+      - button "Save" [ref=e422] [cursor=pointer]:
+        - img [ref=e424]
+        - text: Save
+```

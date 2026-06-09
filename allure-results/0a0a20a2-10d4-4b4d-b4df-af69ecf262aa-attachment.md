@@ -1,0 +1,279 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e6]: Form Management
+        - generic [ref=e7]:
+          - paragraph [ref=e9]: (Admin)
+          - button [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+    - generic [ref=e13]:
+      - img [ref=e16]
+      - separator [ref=e17]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - button [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+            - generic [ref=e26]: Admin Panel
+            - img [ref=e27]
+          - generic [ref=e32]:
+            - button [ref=e34] [cursor=pointer]:
+              - generic [ref=e36]: Partners
+            - button [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Projects
+            - button [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Form Management
+            - button [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: Supervisors
+              - img [ref=e49]
+            - button [ref=e52] [cursor=pointer]:
+              - generic [ref=e54]: App Users
+              - img [ref=e55]
+            - button [ref=e58] [cursor=pointer]:
+              - generic [ref=e60]: Location
+            - button [ref=e62] [cursor=pointer]:
+              - generic [ref=e64]: Submitted Forms
+            - button [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: Roles and Permissions
+      - list [ref=e69]:
+        - listitem [ref=e70]
+        - listitem [ref=e71]:
+          - button [ref=e73] [cursor=pointer]:
+            - text: Help
+            - img [ref=e75]
+    - generic [ref=e77]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - img [ref=e83] [cursor=pointer]
+          - generic [ref=e87]: Filter
+        - generic [ref=e89]:
+          - generic: Search by form name
+          - generic [ref=e90]:
+            - textbox [ref=e91]
+            - button [ref=e93] [cursor=pointer]:
+              - img [ref=e94]
+            - group:
+              - generic: Search by form name
+        - generic [ref=e97]:
+          - button [ref=e99] [cursor=pointer]:
+            - img [ref=e101]
+            - text: Add Form
+          - button [ref=e104] [cursor=pointer]:
+            - img [ref=e106]
+            - text: Export
+      - generic [ref=e110]:
+        - table [ref=e112]:
+          - rowgroup [ref=e113]:
+            - row [ref=e114]:
+              - columnheader [ref=e115]:
+                - generic [ref=e116]: Actions
+              - columnheader [ref=e117]:
+                - button [ref=e119] [cursor=pointer]:
+                  - text: Form
+                  - img [ref=e120]
+              - columnheader [ref=e122]:
+                - generic [ref=e123]: Project
+              - columnheader [ref=e124]:
+                - generic [ref=e125]: Questions
+              - columnheader [ref=e126]:
+                - generic [ref=e127]:
+                  - text: Upload Status
+                  - button [ref=e128] [cursor=pointer]:
+                    - img [ref=e129]
+              - columnheader [ref=e131]:
+                - generic [ref=e132]: Form Category
+          - rowgroup [ref=e133]:
+            - checkbox [ref=e134]:
+              - cell [ref=e135]:
+                - img [ref=e140] [cursor=pointer]
+              - cell [ref=e143]:
+                - paragraph [ref=e144]: Qa
+              - cell [ref=e145]:
+                - paragraph [ref=e146]: Bhavya Partner Project
+              - cell [ref=e147]:
+                - paragraph [ref=e148] [cursor=pointer]: Questions(2)
+              - cell [ref=e149]:
+                - paragraph [ref=e150]: Completed
+              - cell [ref=e151]:
+                - paragraph [ref=e152]: Land Information
+            - checkbox [ref=e153]:
+              - cell [ref=e154]:
+                - img [ref=e159] [cursor=pointer]
+              - cell [ref=e162]:
+                - paragraph [ref=e163]: Test Remove Synonyms1
+              - cell [ref=e164]:
+                - paragraph [ref=e165]: Soybean Quality
+              - cell [ref=e166]:
+                - paragraph [ref=e167] [cursor=pointer]: Questions(9)
+              - cell [ref=e168]:
+                - paragraph [ref=e169]: Completed
+              - cell [ref=e170]:
+                - paragraph [ref=e171]: Land Information
+            - checkbox [ref=e172]:
+              - cell [ref=e173]:
+                - img [ref=e178] [cursor=pointer]
+              - cell [ref=e181]:
+                - paragraph [ref=e182]: Testing Form New Schema
+              - cell [ref=e183]:
+                - paragraph [ref=e184]: Soybean Quality
+              - cell [ref=e185]:
+                - paragraph [ref=e186] [cursor=pointer]: Questions(9)
+              - cell [ref=e187]:
+                - paragraph [ref=e188]: Completed
+              - cell [ref=e189]:
+                - paragraph [ref=e190]: Harvest
+            - checkbox [ref=e191]:
+              - cell [ref=e192]:
+                - img [ref=e197] [cursor=pointer]
+              - cell [ref=e200]:
+                - paragraph [ref=e201]: Fail Pass Form
+              - cell [ref=e202]:
+                - paragraph [ref=e203]: pass fail project
+              - cell [ref=e204]:
+                - paragraph [ref=e205] [cursor=pointer]: Questions(10)
+              - cell [ref=e206]:
+                - paragraph [ref=e207]: Completed
+              - cell [ref=e208]:
+                - paragraph [ref=e209]: Land Information
+            - checkbox [ref=e210]:
+              - cell [ref=e211]:
+                - img [ref=e216] [cursor=pointer]
+              - cell [ref=e219]:
+                - paragraph [ref=e220]: Pass Fail Form
+              - cell [ref=e221]:
+                - paragraph [ref=e222]: Demo test project
+              - cell [ref=e223]:
+                - paragraph [ref=e224] [cursor=pointer]: Questions(9)
+              - cell [ref=e225]:
+                - paragraph [ref=e226]: Completed
+              - cell [ref=e227]:
+                - paragraph [ref=e228]: Default
+            - checkbox [ref=e229]:
+              - cell [ref=e230]:
+                - img [ref=e235] [cursor=pointer]
+              - cell [ref=e238]:
+                - paragraph [ref=e239]: Demo Verify Form
+              - cell [ref=e240]:
+                - paragraph [ref=e241]: Demo test project
+              - cell [ref=e242]:
+                - paragraph [ref=e243] [cursor=pointer]: Questions(5)
+              - cell [ref=e244]:
+                - paragraph [ref=e245]: Completed
+              - cell [ref=e246]:
+                - paragraph [ref=e247]: Fertilizer Usage
+            - checkbox [ref=e248]:
+              - cell [ref=e249]:
+                - img [ref=e254] [cursor=pointer]
+              - cell [ref=e257]:
+                - paragraph [ref=e258]: Demo Form 1
+              - cell [ref=e259]:
+                - paragraph [ref=e260]: Demo project agct
+              - cell [ref=e261]:
+                - paragraph [ref=e262] [cursor=pointer]: Questions(8)
+              - cell [ref=e263]:
+                - paragraph [ref=e264]: Completed
+              - cell [ref=e265]:
+                - paragraph [ref=e266]: Pests and Pesticide
+            - checkbox [ref=e267]:
+              - cell [ref=e268]:
+                - img [ref=e273] [cursor=pointer]
+              - cell [ref=e276]:
+                - paragraph [ref=e277]: Mock Form 1
+              - cell [ref=e278]:
+                - paragraph [ref=e279]: Mock 1
+              - cell [ref=e280]:
+                - paragraph [ref=e281] [cursor=pointer]: Questions(2)
+              - cell [ref=e282]:
+                - paragraph [ref=e283]: Completed
+              - cell [ref=e284]:
+                - paragraph [ref=e285]: Irrigation Information
+            - checkbox [ref=e286]:
+              - cell [ref=e287]:
+                - img [ref=e292] [cursor=pointer]
+              - cell [ref=e295]:
+                - paragraph [ref=e296]: Test Form 4
+              - cell [ref=e297]:
+                - paragraph [ref=e298]: SmartU
+              - cell [ref=e299]:
+                - paragraph [ref=e300] [cursor=pointer]: Questions(1)
+              - cell [ref=e301]:
+                - paragraph [ref=e302]: Completed
+              - cell [ref=e303]:
+                - paragraph [ref=e304]: Harvest
+            - checkbox [ref=e305]:
+              - cell [ref=e306]:
+                - img [ref=e311] [cursor=pointer]
+              - cell [ref=e314]:
+                - paragraph [ref=e315]: Test Form 3
+              - cell [ref=e316]:
+                - paragraph [ref=e317]: SmartU
+              - cell [ref=e318]:
+                - paragraph [ref=e319] [cursor=pointer]: Questions(1)
+              - cell [ref=e320]:
+                - paragraph [ref=e321]: Completed
+              - cell [ref=e322]:
+                - paragraph [ref=e323]: Seed and Sowing
+        - generic [ref=e325]:
+          - paragraph [ref=e326]: 1–10 of 179
+          - generic [ref=e327]:
+            - button [disabled]:
+              - img
+            - button [ref=e328] [cursor=pointer]:
+              - img [ref=e329]
+  - generic [ref=e332]:
+    - generic [ref=e333]:
+      - heading "Add Form" [level=4] [ref=e335]
+      - generic [ref=e337] [cursor=pointer]:
+        - heading "Collapse" [level=6] [ref=e338]
+        - img [ref=e339]
+      - img [ref=e342] [cursor=pointer]
+      - generic [ref=e344]:
+        - generic [ref=e345]:
+          - paragraph [ref=e346]: Form Name
+          - generic [ref=e348]:
+            - textbox "Without label" [ref=e349]: Test Form
+            - group
+        - generic [ref=e350]:
+          - paragraph [ref=e351]: Form Category
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - text: Select Form Category
+              - generic [ref=e355]: "*"
+            - generic [ref=e356]:
+              - combobox "Select Form Category" [ref=e357]: Land Information
+              - button "Open" [ref=e359] [cursor=pointer]:
+                - img [ref=e360]
+              - group:
+                - generic: Select Form Category *
+        - generic [ref=e362]:
+          - paragraph [ref=e363]: Projects
+          - generic [ref=e365]:
+            - generic [ref=e366]:
+              - text: Select Projects
+              - generic [ref=e367]: "*"
+            - generic [ref=e368]:
+              - combobox "Select Projects" [active] [ref=e369]: Automation Project
+              - generic [ref=e370]:
+                - button "Clear" [ref=e371] [cursor=pointer]:
+                  - img [ref=e372]
+                - button "Open" [ref=e374] [cursor=pointer]:
+                  - img [ref=e375]
+              - group:
+                - generic: Select Projects *
+        - paragraph [ref=e378]: Add Questions
+    - generic [ref=e380]:
+      - paragraph [ref=e383] [cursor=pointer]: + Click here to upload questions
+      - generic [ref=e384]:
+        - button [ref=e385] [cursor=pointer]:
+          - img [ref=e386]
+        - paragraph [ref=e388] [cursor=pointer]: Sample
+    - paragraph [ref=e390] [cursor=pointer]: + Click here to add question
+    - generic [ref=e391]:
+      - button "Cancel" [ref=e393] [cursor=pointer]: Cancel
+      - button "Save" [ref=e395] [cursor=pointer]:
+        - img [ref=e397]
+        - text: Save
+```

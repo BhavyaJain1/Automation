@@ -1,0 +1,111 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e6]: Form Management
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - paragraph
+            - paragraph [ref=e9]: (Admin)
+          - button "account of current user" [ref=e10] [cursor=pointer]:
+            - img [ref=e11]
+    - generic [ref=e13]:
+      - img "logo" [ref=e16]
+      - separator [ref=e17]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - button "Admin Panel" [ref=e20] [cursor=pointer]:
+            - img [ref=e22]
+            - generic [ref=e26]: Admin Panel
+            - img [ref=e27]
+          - generic [ref=e32]:
+            - button "Partners" [ref=e34] [cursor=pointer]:
+              - generic [ref=e36]: Partners
+            - button "Projects" [ref=e38] [cursor=pointer]:
+              - generic [ref=e40]: Projects
+            - button "Form Management" [ref=e42] [cursor=pointer]:
+              - generic [ref=e44]: Form Management
+            - button "Supervisors" [ref=e46] [cursor=pointer]:
+              - generic [ref=e48]: Supervisors
+              - img [ref=e49]
+            - button "App Users" [ref=e52] [cursor=pointer]:
+              - generic [ref=e54]: App Users
+              - img [ref=e55]
+            - button "Location" [ref=e58] [cursor=pointer]:
+              - generic [ref=e60]: Location
+            - button "Submitted Forms" [ref=e62] [cursor=pointer]:
+              - generic [ref=e64]: Submitted Forms
+            - button "Roles and Permissions" [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: Roles and Permissions
+      - list [ref=e69]:
+        - listitem [ref=e70]
+        - listitem [ref=e71]:
+          - button "Help" [ref=e73] [cursor=pointer]:
+            - text: Help
+            - img [ref=e75]
+  - generic [ref=e77]:
+    - generic [ref=e79]:
+      - generic [ref=e80]:
+        - img [ref=e83] [cursor=pointer]
+        - generic [ref=e87]: Filter
+      - generic [ref=e89]:
+        - generic: Search by form name
+        - generic [ref=e90]:
+          - textbox "Search by form name" [ref=e91]
+          - button [ref=e93] [cursor=pointer]:
+            - img [ref=e94]
+          - group:
+            - generic: Search by form name
+      - generic [ref=e97]:
+        - button "Add Form" [ref=e99] [cursor=pointer]:
+          - img [ref=e101]
+          - text: Add Form
+        - button "Export" [ref=e104] [cursor=pointer]:
+          - img [ref=e106]
+          - text: Export
+    - generic [ref=e110]:
+      - table "sticky table" [ref=e112]:
+        - rowgroup [ref=e113]:
+          - row "Actions Form Project Questions Upload Status Form Category" [ref=e114]:
+            - columnheader "Actions" [ref=e115]:
+              - generic [ref=e116]: Actions
+            - columnheader "Form" [ref=e117]:
+              - button "Form" [ref=e119] [cursor=pointer]:
+                - text: Form
+                - img [ref=e120]
+            - columnheader "Project" [ref=e122]:
+              - generic [ref=e123]: Project
+            - columnheader "Questions" [ref=e124]:
+              - generic [ref=e125]: Questions
+            - columnheader "Upload Status" [ref=e126]:
+              - generic [ref=e127]:
+                - text: Upload Status
+                - button [ref=e128] [cursor=pointer]:
+                  - img [ref=e129]
+            - columnheader "Form Category" [ref=e131]:
+              - generic [ref=e132]: Form Category
+        - rowgroup [ref=e133]:
+          - checkbox "Automation Test Form Automation project Questions(9) Pending Land Information" [ref=e134]:
+            - cell [ref=e135]:
+              - img [ref=e140] [cursor=pointer]
+            - cell "Automation Test Form" [ref=e143]:
+              - paragraph [ref=e144]: Automation Test Form
+            - cell "Automation project" [ref=e145]:
+              - paragraph [ref=e146]: Automation project
+            - cell "Questions(9)" [ref=e147]:
+              - paragraph [ref=e148] [cursor=pointer]: Questions(9)
+            - cell "Pending" [ref=e149]:
+              - paragraph [ref=e150]: Pending
+            - cell "Land Information" [ref=e151]:
+              - paragraph [ref=e152]: Land Information
+      - generic [ref=e154]:
+        - paragraph [ref=e155]: 1–1 of 1
+        - generic [ref=e156]:
+          - button "Go to previous page" [disabled]:
+            - img
+          - button "Go to next page" [disabled]:
+            - img
+```
